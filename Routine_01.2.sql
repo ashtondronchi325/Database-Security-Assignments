@@ -1,5 +1,8 @@
 --Demonstrate at least two rejected inserts that violate your constraints.
 
+/*The purpose of this query is to test our constraints from Routine_01 to make sure they work
+with our example data, and any new entries we may generate.*/
+
 /* =============================================
    CONSTRAINT TESTING
    These inserts should all be rejected.
