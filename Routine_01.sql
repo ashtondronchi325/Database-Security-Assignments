@@ -1,3 +1,15 @@
+/*Create the five related tables and populate them with the required test data. (3 Points)
+Include:
+Primary and foreign keys.
+Appropriate nullability and data types.
+Constraints rejecting a due date earlier than the start date, a return date earlier than the start date, 
+and nonpositive daily rates.
+A constraint preventing the same equipment item from appearing twice within one rental.
+A relationship diagram or written explanation of the relationships.
+*/
+
+/*The purpose of this query is to create and populate our tables within the database as well as define the 
+relationships and constraints within it as per the request of this assignment*/
 
 /* =============================================
    EQUIPMENT RENTAL DATABASE
