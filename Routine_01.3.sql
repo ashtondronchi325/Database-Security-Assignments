@@ -1,3 +1,5 @@
+/*The purpose of this routine is to verify our tables' information as per the competencies 
+of our assignment*/
 
 /* =============================================
    VERIFY INITIAL DATA COUNTS
