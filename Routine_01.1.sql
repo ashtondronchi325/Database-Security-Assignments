@@ -8,8 +8,77 @@ A constraint preventing the same equipment item from appearing twice within one 
 A relationship diagram or written explanation of the relationships.
 */
 
-/*The purpose of this query is to create and populate our tables within the database as well as define the 
-relationships and constraints within it as per the request of this assignment*/
+
+/*
+=========================================================
+Routine 01: Create and Populate Rental Database and Tables
+
+Purpose:
+Create the initial equipment rental database structure
+consisting of five related tables: Customers,
+EquipmentCategories, Equipment, Rentals, and RentalItems.
+
+Establish primary keys, foreign keys, data types, nullability,
+and integrity constraints to maintain accurate and
+consistent rental records.
+
+Populate the database with the required initial test data
+and demonstrate constraint enforcement through rejected
+inserts.
+
+Database Context:
+Requires an existing Rental database (or whatever you name it, so long as it's consistent)
+
+Dependencies:
+None. This is the initial database setup routine.
+
+Important Assumptions:
+- Each Equipment record represents one physical item.
+- Each Rental may contain multiple equipment items.
+- All items within a rental share the same rental dates.
+- A NULL ReturnDate indicates an open rental.
+- Historical rental rates are stored in RentalItems.
+- Agreed charges use the planned rental duration, with
+  a minimum of one billable day.
+- Monetary values use DECIMAL(10,2).
+- December 11, 2026, is the fixed reference date for
+  overdue rental calculations.
+- Taxes, deposits, discounts, and late fees are excluded.
+
+Expected Results:
+- Five related tables are successfully created.
+- Primary keys, foreign keys, and CHECK/UNIQUE
+  constraints enforce data integrity.
+- Initial test data meets the minimum record requirements:
+      12 Customers
+       4 Equipment Categories
+      16 Equipment Items
+      20 Rentals
+      35 Rental Items
+- Customers without rentals and equipment never rented
+  are included.
+- Returned, open, and overdue rentals are represented.
+- Multiple-category and cross-month rentals are included.
+- Invalid inserts are rejected by the appropriate
+  database constraints.
+
+Cleanup Instructions:
+WARNING: DESTRUCTIVE COMMANDS
+This script drops existing versions of the five tables
+before recreating them. All existing records in these
+tables will be permanently deleted.
+
+Execute only when creating or intentionally resetting
+the initial assignment database.
+
+Execution:
+Run the complete script in SQL Server Management Studio.
+Verify the resulting record counts, relationships,
+and constraint tests using the included queries.
+
+=========================================================
+*/
+
 
 /* =============================================
    EQUIPMENT RENTAL DATABASE
