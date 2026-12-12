@@ -8,7 +8,6 @@ A constraint preventing the same equipment item from appearing twice within one 
 A relationship diagram or written explanation of the relationships.
 */
 
-
 /*
 =========================================================
 Routine 01: Create and Populate Rental Database and Tables
