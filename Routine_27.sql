@@ -1,4 +1,11 @@
-
+/*Use TRY…CATCH and an error logging table to capture:
+Error number.
+Error message.
+Severity and state.
+Procedure and line number.
+Timestamp.
+Login identity.
+*/
 /*
 ============================================================
 Routine 27: Create Reusable Error Logging
